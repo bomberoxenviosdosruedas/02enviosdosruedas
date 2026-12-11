@@ -25,6 +25,7 @@ generated/
 test-results/
 scratch/
 .scratch/
+state/
 .stitch/
 site/
 .site/
@@ -75,4 +76,5 @@ screenshots/
 .specify/
 .skills/
 skills/
+skills-lock.json
 /.qwen
