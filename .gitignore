@@ -3,99 +3,59 @@ node_modules/
 .next/
 *.tsbuildinfo
 coverage/
+.turbo/
+.pnpm-store/
+.vercel/
+
+# Environment & Secrets
+.env*
+!.env.example
 
 # IDE & OS
 .DS_Store
 *.log
 .vscode/*
 
-# Environment
-.env*
-!.env.example
-
-# Generated / Cache
+# Generated / Cache / Testing
 .prisma/
 generated/
-.vercel
-.stitch/*
-site/*
+.vitest/
+.playwright/
+.playwright-mcp/
+test-results/
 scratch/
-.playwright-mcp/*
-
-# Documentation (local only)
-docs/prompts/*
-docs/sitio_completo.html
-docs/diseno/*
-docs/contexto/correo_propio/*
-public/optimizadas/*
-public/optimizadas_2/*
-
-# Assets (local only)
-homepage-mobile.png
-homepage-desktop.png
-screenshots/www_enviosdosruedas_com_desktop.png
-
-# Skills (local only)
-skills/*
-
-# Agent configs (local only)
-.agents/*
-!.agents/skills/
-!.agents/skills.json
-.claude/*
-!.claude/settings.json
-.gemini/*
-.specify/*
-
-# Design sync (Claude Design)
-.ds-sync/
-.ds-pkg/
-ds-bundle/
-.design-sync/.cache/
-.design-sync/learnings/
-.design-sync/node_modules
-
-# Documents
-document.md
-document.html
-document.pdf
-exports/
-
-# === AI AGENTS IGNORE (Unificado: reemplaza .aiexclude, .geminiignore, .cursorignore, etc.) ===
-# Ignora carpetas pesadas y artefactos de build para que los agentes de IA no las lean
-# y consuman tokens innecesariamente.
-
-# Build outputs & cache
-.next/
-node_modules/
-*.tsbuildinfo
-coverage/
-.vercel/
-.prisma/
-generated/
-.stitch/
-.site/
 .scratch/
+.stitch/
+site/
+.site/
+graphify-out/
+src/graphify-out/
+__pycache__/
+*.py[cod]
+
+# Design Sync & Prototipos locales (pesados, no necesarios en producción)
 .ds-sync/
 .ds-pkg/
 ds-bundle/
 .design-sync/
+.superdesign/
+/replicas/
+/replicacion/
+/design-system/
+/prompts/
+/source/
+/scrapes/
+/v11/
+/exports/
 
-# IDE & OS
-.vscode/
-.DS_Store
-*.log
-
-# Environment & secrets
-.env*
-!.env.example
-
-# Documentation local (prompts, specs, internals)
-docs/prompts/
-docs/paginas/
-docs/sitio_completo.html
-docs/diseno/
-docs/contexto/correo_propio/
+# Documentación y reportes locales (pesados, no necesarios para build/import)
+/docs/
+document.md
+document.html
+document.pdf
+report.html
+report.md
+report.txt
 
 # Assets locales no versionados
 public/optimizadas/
@@ -104,37 +64,15 @@ homepage-mobile.png
 homepage-desktop.png
 screenshots/
 
-# Agent configs locales
+# AI Agents & Skills locales (evita superar el límite de 100 MB en GitHub/Gemini)
 .agents/
-!.agents/skills/
-!.agents/skills.json
 .claude/
-!.claude/settings.json
 .gemini/
+.qwen/
+.cortex/
+.opencode/
+.omc/
 .specify/
 .skills/
-
-# Playwright / testing artifacts
-.playwright-mcp/
-.playwright/
-test-results/
-
-# Turbo / pnpm cache
-.turbo/
-.pnpm-store/
-docs/paginas_en_txt/*
-v11/*
-# Python (scripts/ y sus tests)
-__pycache__/
-*.py[cod]
-
-.vercel
-.env*
-graphify-out/*
-src/graphify-out/*
-.qwen/*
-.cortex/*
-.superdesign
-/replicas
-/design-system
-/prompts
+skills/
+/.qwen
